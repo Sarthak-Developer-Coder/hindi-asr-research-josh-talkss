@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv*/
+venv/
+.env
+
+# Data artifacts
+/data/raw/**
+/data/cache/**
+/data/processed/**
+/reports/**
+/models/**
+
+# OS
+.DS_Store
+Thumbs.db
